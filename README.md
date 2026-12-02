@@ -18,3 +18,5 @@ Linux enablement on MacBook8,1 (aka MacBook Retina, 12-inch, Early 2015)
   - TDM speaker amplifiers, 4-pole headset-mic detection, measured runtime-PM/D3 jack behaviour, SPIN model-checking of the headset locking protocol (with fault injection), AI-review caveats, suspend wake-source bisection (`LID0`), and a DKMS deployment pitfall.
 - [SPIN Model (`cs4208_mb81_verification.pml`)](cs4208_mb81_verification.pml)
   - Promela model of the CS4208 headset detection / runtime PM / unsol / shutdown protocol referenced by the report above.
+- [Sanitized `lspci -vvnn` Dump](lspci-vvnn.txt)
+  - Full `sudo lspci -vvnn` output from MacBook8,1 (with the Broadcom BCM4350 Device Serial Number redacted), showing PCI enumeration and driver bindings (`pxa2xx_spi_pci`, `dw_dmac_pci`, `8250_lpss`, `snd_hda_intel`, `brcmfmac`, `nvme`).
